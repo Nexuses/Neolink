@@ -142,16 +142,6 @@
   }
   renderHeatmap("2026");
 
-  const yearBtn = $("#hmYearBtn");
-  let curYear = "2026";
-  if (yearBtn) {
-    yearBtn.addEventListener("click", () => {
-      curYear = curYear === "2026" ? "2025" : "2026";
-      yearBtn.querySelector("span").textContent = curYear;
-      renderHeatmap(curYear);
-    });
-  }
-
   // Hero workspace tab switcher (updates KPI numbers smoothly)
   const TAB_KPIS = {
     overview: [
@@ -244,7 +234,6 @@
   const SPECS = {
     tech: {
       label: "Technology",
-      url: "technology-staffing.html",
       roles: [
         "Software Engineer",
         "Cloud & DevOps Engineer",
@@ -258,7 +247,6 @@
     },
     biz: {
       label: "Business systems",
-      url: "business-systems-erp-staffing.html",
       roles: [
         "NetSuite Administrator",
         "SAP Consultant",
@@ -272,7 +260,6 @@
     },
     ops: {
       label: "Operations",
-      url: "operations-staffing.html",
       roles: [
         "Supply Chain Analyst",
         "Demand Planner",
@@ -286,7 +273,6 @@
     },
     fin: {
       label: "Finance & admin",
-      url: "finance-admin-staffing.html",
       roles: [
         "Staff Accountant",
         "Financial Analyst",
@@ -301,7 +287,6 @@
   };
 
   const roleChipsEl = $("#roleChips");
-  const specCtaLink = $("#specCtaLink");
   function renderSpecRoles(key) {
     const s = SPECS[key];
     if (!s || !roleChipsEl) return;
@@ -319,10 +304,6 @@
       );
       roleChipsEl.appendChild(btn);
     });
-    if (specCtaLink) {
-      specCtaLink.href = s.url;
-      specCtaLink.textContent = "Explore " + s.label;
-    }
   }
   $$("#specTabs .spec-tab").forEach((b) =>
     b.addEventListener("click", () => renderSpecRoles(b.dataset.spec))
@@ -377,13 +358,13 @@
     };
     liveJobsEl.innerHTML = OPEN_JOBS.slice(0, 4)
       .map(
-        (j) => `<a class="live-job" href="job.html?id=${encodeURIComponent(j.id)}">
+        (j) => `<div class="live-job">
           <div>
             <strong>${j.title}</strong>
             <small>${j.location} · ${j.setup} · ${j.model}</small>
           </div>
           <span class="live-job__pay">${fmtPay(j.pay)}</span>
-        </a>`
+        </div>`
       )
       .join("");
   }

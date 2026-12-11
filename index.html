@@ -137,7 +137,7 @@
           </p>
           <div class="hero__actions">
             <a class="btn-lum" href="#contact" data-goto="hire">Request Talent</a>
-            <a class="btn-glass" href="jobs.html">Browse Open Jobs</a>
+            <a class="btn-glass" href="#contact" data-goto="seek">I'm looking for work</a>
           </div>
           <div class="hero__trust">
             <span>Founded 2014</span>
@@ -164,8 +164,6 @@
                   <button type="button" data-tab="ops">Operations</button>
                 </div>
                 <div class="dash-tools">
-                  <span class="dash-iconbtn" aria-hidden="true"><svg class="ico"><use href="#i-search"/></svg></span>
-                  <span class="dash-iconbtn" aria-hidden="true"><svg class="ico"><use href="#i-cal"/></svg></span>
                   <img class="dash-avatar" src="assets/generated/portrait-2.jpg" alt="Lead recruiter">
                 </div>
               </div>
@@ -204,9 +202,7 @@
                 <div class="dash-panel">
                   <div class="dash-panel__head">
                     <h3>Screening &amp; placement velocity</h3>
-                    <button type="button" class="dash-select" id="hmYearBtn">
-                      <span>2026</span> <svg class="ico" style="width:13px;height:13px"><use href="#i-chev"/></svg>
-                    </button>
+                    <span class="dash-select dash-select--static">2026</span>
                   </div>
                   <div class="heatmap-months" aria-hidden="true">
                     <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
@@ -230,7 +226,7 @@
                 <div class="dash-panel">
                   <div class="dash-panel__head">
                     <h3>Open Roles by Practice</h3>
-                    <a class="dash-select" href="jobs.html">See All</a>
+                    <a class="dash-select" href="#job-seekers">See open roles</a>
                   </div>
                   <div class="gauge-wrap">
                     <svg class="gauge-svg" viewBox="0 0 220 120" aria-hidden="true">
@@ -444,35 +440,34 @@
       <div class="orb-ring orb-ring--4" aria-hidden="true"></div>
 
       <div class="orb-nodes">
-        <a class="orb-node" href="technology-staffing.html" style="left:21%; top:43%;">
+        <div class="orb-node" style="left:21%; top:43%;">
           <span class="orb-medallion"><svg class="ico" style="color:#6BC0FF"><use href="#i-code"/></svg></span>
           <span class="orb-label">Technology &amp; Software</span>
-        </a>
-        <a class="orb-node" href="business-systems-erp-staffing.html" style="left:13%; top:71%;">
+        </div>
+        <div class="orb-node" style="left:13%; top:71%;">
           <span class="orb-medallion"><svg class="ico" style="color:#8CD1FF"><use href="#i-layers"/></svg></span>
           <span class="orb-label">NetSuite &amp; ERP</span>
-        </a>
-        <a class="orb-node" href="industries.html#manufacturing" style="left:36%; top:76%;">
+        </div>
+        <div class="orb-node" style="left:36%; top:76%;">
           <span class="orb-medallion"><svg class="ico" style="color:#6FCA4D"><use href="#i-factory"/></svg></span>
           <span class="orb-label">Manufacturing</span>
-        </a>
-        <a class="orb-node" href="operations-staffing.html" style="left:65%; top:76%;">
+        </div>
+        <div class="orb-node" style="left:65%; top:76%;">
           <span class="orb-medallion"><svg class="ico" style="color:#6BC0FF"><use href="#i-truck"/></svg></span>
           <span class="orb-label">Supply Chain &amp; Logistics</span>
-        </a>
-        <a class="orb-node" href="industries.html#retail" style="left:79%; top:45%;">
+        </div>
+        <div class="orb-node" style="left:79%; top:45%;">
           <span class="orb-medallion"><svg class="ico" style="color:#F89813"><use href="#i-cart"/></svg></span>
           <span class="orb-label">Retail &amp; eCommerce</span>
-        </a>
-        <a class="orb-node" href="finance-admin-staffing.html" style="left:87%; top:72%;">
+        </div>
+        <div class="orb-node" style="left:87%; top:72%;">
           <span class="orb-medallion"><svg class="ico" style="color:#F89813"><use href="#i-calc"/></svg></span>
           <span class="orb-label">Finance &amp; Accounting</span>
-        </a>
+        </div>
       </div>
 
       <div class="orb-caption">
         Industries across Greater Milwaukee we actively staff for.
-        <a href="industries.html">Explore all industries &rarr;</a>
       </div>
     </section>
 
@@ -497,7 +492,7 @@
                 <li><span class="chk"><svg class="ico"><use href="#i-check"/></svg></span> Contract-to-hire to see real performance before committing</li>
                 <li><span class="chk"><svg class="ico"><use href="#i-check"/></svg></span> Direct hire for long-term permanent team additions</li>
               </ul>
-              <a class="btn-lum" href="employers.html">For Employers</a>
+              <a class="btn-lum" href="#contact" data-goto="hire">Request Talent</a>
             </div>
             <div class="stack-visual">
               <div class="impact-widget">
@@ -534,7 +529,6 @@
                 <button type="button" class="spec-tab" role="tab" data-spec="fin" aria-selected="false">Finance &amp; Admin</button>
               </div>
               <div class="role-chips" id="roleChips"></div>
-              <a class="btn-lum" id="specCtaLink" href="technology-staffing.html">Explore Technology</a>
             </div>
             <div class="stack-visual">
               <div class="flow-box">
@@ -564,7 +558,7 @@
                 <li><span class="chk"><svg class="ico"><use href="#i-check"/></svg></span> We always ask permission before sharing your resume</li>
                 <li><span class="chk"><svg class="ico"><use href="#i-check"/></svg></span> Honest feedback after every interview and check-ins after you start</li>
               </ul>
-              <a class="btn-lum" href="jobs.html">Browse All Open Jobs</a>
+              <a class="btn-lum" href="#contact" data-goto="seek">Send Your Resume</a>
             </div>
             <div class="stack-visual">
               <div class="live-jobs" id="liveJobsFeed"></div>

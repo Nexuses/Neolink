@@ -693,6 +693,10 @@ h1, h2, h3, h4, p {
   font-size: 12px;
   color: var(--ink-2);
 }
+.dash-select--static {
+  cursor: default;
+  pointer-events: none;
+}
 
 /* Heatmap Matrix (Exact Cegnify Monthly Dot/Square Heatmap in NeoLink Blue) */
 .heatmap-months {
@@ -1723,7 +1727,7 @@ h1, h2, h3, h4, p {
   border: 1px solid rgba(255, 255, 255, 0.08);
   transition: border-color 0.25s, transform 0.25s var(--ease);
 }
-.live-job:hover {
+a.live-job:hover {
   border-color: rgba(124, 196, 245, 0.45);
   transform: translateX(4px);
 }
